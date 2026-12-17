@@ -1,6 +1,6 @@
 cask "hammerdeck" do
-  version "0.3.1"
-  sha256 "72ab9564cc91a6936c236185e82d61f441794eaffc25f3c1a21a716e76c7a526"
+  version "0.4.0"
+  sha256 "d9b36cd8e22efda3796c8cb46b64f265d840b0bd27b2ddf3de24dbd7e09a9118"
 
   url "https://github.com/kouxing2000/hammerdeck/releases/download/v#{version}/Hammerdeck-#{version}.dmg"
   name "Hammerdeck"
